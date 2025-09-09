@@ -1,5 +1,6 @@
+import NavMenu from '@/components/NavMenu';
 import './globals.css';
-import {Inter, Poppins} from 'next/font/google';
+import { Poppins} from 'next/font/google';
 const poppins = Poppins({
   weight: ['100', '300', '500'],
   subsets: ['latin']
@@ -12,8 +13,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={Inter.className}>
-        
+      <body className={poppins.className}>
+        <NavMenu />
         {children}
         
         </body>
